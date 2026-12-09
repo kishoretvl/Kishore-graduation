@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kishore//Graduation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kishore-graduation-20261210@invitation.local
+DTSTAMP:20261209T120000Z
+DTSTART:20261210T133000Z
+DTEND:20261210T144500Z
+SUMMARY:Kishore Rengarajan - Graduation livestream
+DESCRIPTION:Watch free at the official university livestream.
+URL:https://www.nottingham.ac.uk/studentservices/servicedetails/graduation
+ /on-the-day/live-stream.aspx
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Graduation starts in one hour
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Graduation starts now
+END:VALARM
+END:VEVENT
+END:VCALENDAR
